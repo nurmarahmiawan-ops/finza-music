@@ -165,11 +165,11 @@ class RecognitionWidgetService : Service() {
             if (isActiveOrPending) stop(context)
         }
 
-        private const val EXTRA_START_TOKEN = "com.metrolist.music.recognizer.EXTRA_START_TOKEN"
+        private const val EXTRA_START_TOKEN = "com.finza.music.recognizer.EXTRA_START_TOKEN"
 
-        const val ACTION_STOP = "com.metrolist.music.recognizer.STOP"
-        const val ACTION_START = "com.metrolist.music.recognizer.START"
-        const val ACTION_TOGGLE = "com.metrolist.music.widget.recognizer.TOGGLE"
+        const val ACTION_STOP = "com.finza.music.recognizer.STOP"
+        const val ACTION_START = "com.finza.music.recognizer.START"
+        const val ACTION_TOGGLE = "com.finza.music.widget.recognizer.TOGGLE"
         private const val CHANNEL_ID = "widget_recognition"
         private const val NOTIFICATION_ID = 1500
     }
